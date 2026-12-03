@@ -1,0 +1,26 @@
+[
+    {
+        "id": "H01",
+        "nombre": "Hospedaje de ejemplo Norte",
+        "direccion": "Punto didáctico norte, Bagua",
+        "descripcion": "Ficha ficticia para practicar marcadores.",
+        "latitud": -5.6355,
+        "longitud": -78.5310
+    },
+    {
+        "id": "H02",
+        "nombre": "Hospedaje de ejemplo Centro",
+        "direccion": "Punto didáctico centro, Bagua",
+        "descripcion": "Información procedente del archivo local.",
+        "latitud": -5.6390,
+        "longitud": -78.5320
+    },
+    {
+        "id": "H03",
+        "nombre": "Hospedaje de ejemplo Sur",
+        "direccion": "Punto didáctico sur, Bagua",
+        "descripcion": "Un tercer punto para comprobar el recorrido.",
+        "latitud": -5.6420,
+        "longitud": -78.5350
+    }
+]
